@@ -1,0 +1,5 @@
+# No sharing input, as per requests of AoC's developer
+input*.txt
+
+# Don't include binaries in commits
+cmake-build-debug
